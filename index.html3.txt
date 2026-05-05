@@ -1,0 +1,72 @@
+<html>
+
+<head>
+
+    <title>Παιχνίδι Μνήμης</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+ 
+
+    <img src="https://i.postimg.cc/hj5QFmHq/Mindlab-Mind-Bits-(3).png" alt="Λογότυπο Python" width="120">
+
+ 
+
+ 
+
+    <center>
+
+        <h1>Παιχνίδι Εκπαίδευσης Μνήμης </h1>
+
+        <h3>Από την ομάδα: MindLab-MindBits</h3>
+
+    </center>
+
+ 
+
+    <h2>Τι είναι αυτό το παιχνίδι;</h2>
+
+    <p>Η ομάδα μας έφτιαξε ένα σούπερ παιχνίδι για να εκπαιδεύσουμε τη μνήμη μας! Βοηθάει τους ανθρώπους να θυμούνται καλύτερα, παίζοντας και διασκεδάζοντας.</p>
+
+ 
+
+    <h2>Πώς παίζεται:</h2>
+
+    <p>Στην οθόνη εμφανίζονται χρώματα. Εσύ πρέπει να τα πατήσεις με τη σωστή σειρά! Κάθε φορά που κερδίζεις, τα χρώματα γίνονται περισσότερα. Μπορείς να τα θυμηθείς όλα;</p>
+
+ 
+
+    <h2>Τι εργαλεία χρησιμοποιήσαμε;</h2>
+
+    <ul>
+
+        <li>Τη γλώσσα προγραμματισμού Python </li>
+
+        <li>Τη βιβλιοθήκη p5 </li>
+
+        <li>Πολλή φαντασία! </li>
+
+    </ul>
+    <center>
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Λογότυπο Python" width="120">
+
+        <br><br><br> <a href="https://prom.trinket.io/sites/a-turtle-in-space" target="_blank" class="koumpi">ΠΑΙΞΕ ΤΩΡΑ!</a>
+
+    </center>
+    
+<iframe src="https://trinket.io/embed/python/6e06c7674cb4?outputOnly=true" 
+
+        width="430" height="600" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen>
+
+    </iframe>
+ 
+
+    
+
+</body>
+</html>
